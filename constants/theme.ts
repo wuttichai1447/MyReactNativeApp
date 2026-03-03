@@ -5,25 +5,36 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// PlantDoc theme - lime green accent, dark primary
+const tintColorLight = '#65a30d';
+const tintColorDark = '#84cc16';
 
 export const Colors = {
   light: {
     text: '#11181C',
-    background: '#fff',
+    background: '#f4f4f5',
     tint: tintColorLight,
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+    card: '#fff',
+    cardBorder: '#e4e4e7',
+    success: '#22c55e',
+    warning: '#f59e0b',
+    danger: '#ef4444',
   },
   dark: {
     text: '#ECEDEE',
-    background: '#151718',
+    background: '#18181b',
     tint: tintColorDark,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
+    card: '#27272a',
+    cardBorder: '#3f3f46',
+    success: '#22c55e',
+    warning: '#f59e0b',
+    danger: '#ef4444',
   },
 };
 

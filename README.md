@@ -1,8 +1,34 @@
+# แอป React Native (Expo) ของคุณ 👋
+
+โปรเจกต์นี้สร้างด้วย [Expo](https://expo.dev) และ [create-expo-app](https://www.npmjs.com/package/create-expo-app) — พร้อมแท็บ หน้าแรก/สำรวจ และการนำทางแบบ file-based routing
+
+---
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+## วิธีรันแอป (Get started)
+
+1. ติดตั้ง dependencies (ถ้ายังไม่ได้รัน)
+
+   ```bash
+   npm install
+   ```
+
+2. รันแอป
+
+   ```bash
+   npm start
+   ```
+   หรือ `npx expo start`
+
+3. เปิดแอปได้โดย
+   - **เว็บ**: กด `w` ในเทอร์มินัล หรือรัน `npm run web`
+   - **Android**: รัน `npm run android` (ต้องมี Android Studio/Emulator) หรือสแกน QR ด้วยแอป Expo Go
+   - **iOS**: ใช้ได้บน Mac เท่านั้น หรือสแกน QR ด้วย Expo Go บน iPhone
+
+## Get started (English)
 
 1. Install dependencies
 
